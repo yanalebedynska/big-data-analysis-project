@@ -2,3 +2,5 @@
 __pycache__/
 *.pyc
 output/
+# Результати експорту ЛР6
+/lab6_mariia_results/
