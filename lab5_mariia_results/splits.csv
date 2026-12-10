@@ -1,0 +1,4 @@
+﻿split,rows,other,documentary,documentary_pct
+train,60000,40963,19037,31.72833333333333
+validation,20000,13121,6879,34.395
+test,20000,13783,6217,31.085
