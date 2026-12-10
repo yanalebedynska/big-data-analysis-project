@@ -1,0 +1,3 @@
+﻿model,iterations,initial_objective,final_objective
+LinearRegression,15,0.4999916666666651,0.38990247201540396
+LogisticRegression,10,0.6931471805600745,0.5611393296269386
