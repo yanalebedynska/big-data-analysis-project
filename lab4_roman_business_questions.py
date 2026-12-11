@@ -66,7 +66,6 @@ names_df = spark.read \
     )
 
 
-# One row per title and director
 directors_df = crew_df.filter(
     col("directors").isNotNull()
 ).select(
